@@ -58,3 +58,8 @@ cat default
 `cat`-komennolla voi lukea tiedoston sisällön.
 
 > 💡 Linuxissa on tärkeä opetella hakemistoissa liikkumiseen liittyvät komennot. `cd`-komennolla siirrytää hakemistosta toiseen. `.` on hakemisto, jossa olet, `..` on hakemisto, jonka sisällä nykyinen hakemistosi on. `~` on kotihakemistosi. Juurihakemisto on `/` Sisäkkäiset hakemistot erotetaan toisistaan `/`-merkillä (kautta, slash). Windows-koneissa vastaava merkki on `\` (keno, back slash).
+
+Tiedoston sisältöä voi muokata esim. **Nano**-editorilla
+```shell
+nano default
+```
