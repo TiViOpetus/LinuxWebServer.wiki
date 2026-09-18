@@ -16,3 +16,26 @@ Löytyi:3 http://www.nic.funet.fi/debian trixie-updates InRelease
 All packages are up to date.                
 root@www2:/home/mikav# 
 ```
+> 💡 `~` tarkoittaa kotihakemistoa, `$` kertoo että käyttäjällä on tavallisen käyttäjän oikeudet. `#` ilmaisee, että käyttäjällä on pääkäyttöoikeudet.
+
+Jatkossa komentojen yhteydessä näytetään vain komento, ei kehotetta. Kaikki tehdään `root`-käyttäjänä ellei erikseen mainita, että operaatio pitää tehdä tavallisena peruskäyttäjänä.
+
+Palvelimen vaatimat asennuspaketit asennetaan komennolla:
+
+```shell
+apt install nginx
+```
+
+Web-palvelin käynnistetään komennolla
+```shell
+systemctl start nginx
+```
+`systemctl`-demoni (daemon) on ohjelma, joka huolehtii erilaisten ohjemistojen automaattisesta käynnitämisesta ja sammuttamisesta. Komennot Linuxissa noudattavat kaavaa `ohjelma verbi objekti`, esim `systemctl start nginx`: Käsketään `systemctl`-ohjelmaa tekemään käynnistys `nginx`-webpalvelimelle. Seuraavassa taulukossa on tärkeimpiä komentoja:
+
+| Komento | Käyttötarkoitus |
+|---|---|
+`systemctl enable palvelunNimi` | Tekee palvelusta automaattisesti käynnistyvän
+`systemctl start palvelunNimi` | Käynnistää palvelun tai ohjelman
+`systemctl stop palvelunNimi` | Sammuttaa palvelun tai ohjelman
+`systemctl restart palvelunNimi` | uudelleenkäynnistää palvelun tai ohjelman
+`systemctl status palvelunNimi` | näyttää palvelun tai ohjelman tilan
