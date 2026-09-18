@@ -49,9 +49,12 @@ Lopullisesti palvelimen toiminnan voi tarkistaa avaamalla selaimen ja antamalla 
 
 # Web-palvelun konfiguraatio
 
-Linux-koneissa asetukset löytyvät yleensä `etc`-hakemistosta. Seuraavaksi siirrytään tämän alta löytyvään `nginx`-hakemistoon
+Linux-koneissa asetukset löytyvät yleensä `etc`-hakemistosta. Seuraavaksi siirrytään tämän alta löytyvään `nginx`-hakemistoon. Siellä on `nginx.conf`-tiedosto, joka kertoo, että varsinainen konfiguraatio löytyy joko `conf.d`- tai `sites-enabled`-hakemistosta. Uudessa asennuksessa se on `sites-enabled`-hakemistossa nimellä `default`
 
 ```shell
-
+cd /etc/nginx/sites-enabled
+cat default
 ```
+`cat`-komennolla voi lukea tiedoston sisällön.
+
 > 💡 Linuxissa on tärkeä opetella hakemistoissa liikkumiseen liittyvät komennot. `cd`-komennolla siirrytää hakemistosta toiseen. `.` on hakemisto, jossa olet, `..` on hakemisto, jonka sisällä nykyinen hakemistosi on. `~` on kotihakemistosi. Juurihakemisto on `/` Sisäkkäiset hakemistot erotetaan toisistaan `/`-merkillä (kautta, slash). Windows-koneissa vastaava merkki on `\` (keno, back slash).
