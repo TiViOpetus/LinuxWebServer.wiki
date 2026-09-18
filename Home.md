@@ -39,3 +39,19 @@ systemctl start nginx
 `systemctl stop palvelunNimi` | Sammuttaa palvelun tai ohjelman
 `systemctl restart palvelunNimi` | uudelleenkäynnistää palvelun tai ohjelman
 `systemctl status palvelunNimi` | näyttää palvelun tai ohjelman tilan
+
+Jos käynnistyskomennon antamisen jälkeen ruudulle ei tule virheilmoituksia, palvelin on lähtenyt onnistuneesti käyntiin. Tarkempaa tietoa saa antamalla komennon:
+
+```shell
+systemctl status nginx
+```
+Lopullisesti palvelimen toiminnan voi tarkistaa avaamalla selaimen ja antamalla osoitteeksi `localhost` tai `http://127.0.0.1`.
+
+# Web-palvelun konfiguraatio
+
+Linux-koneissa asetukset löytyvät yleensä `etc`-hakemistosta. Seuraavaksi siirrytään tämän alta löytyvään `nginx`-hakemistoon
+
+```shell
+
+```
+> 💡 Linuxissa on tärkeä opetella hakemistoissa liikkumiseen liittyvät komennot. `cd`-komennolla siirrytää hakemistosta toiseen. `.` on hakemisto, jossa olet, `..` on hakemisto, jonka sisällä nykyinen hakemistosi on. `~` on kotihakemistosi. Juurihakemisto on `/` Sisäkkäiset hakemistot erotetaan toisistaan `/`-merkillä (kautta, slash). Windows-koneissa vastaava merkki on `\` (keno, back slash).
