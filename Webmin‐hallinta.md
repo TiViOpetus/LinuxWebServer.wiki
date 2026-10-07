@@ -14,6 +14,11 @@ sh webmin-setup-repo.sh
 ```shell
 apt-get install --install-recommends webmin usermin
 ```
+## Webmin-hallinta selaimella
+Hallinta tapahtuu asennuksen jälkeen ottamalla yhteys selaimella palvelimeen IP-osoitteella ja antamalla porttinumeroksi `10000`. Kirjautumiseen käytetään ensimmäisellä kerralla osoitetta https://palvelimen_ip:10000. Selain ei kuitenkaan suoraan salli kirjautumista, koska palvelimella ei ole julkista sertifikaattia. Hyväksy kirjautuminen tästä huolimatta ja käytä kirjautumiseen `root`-tunnusta ja sen salasanaa.
+
+<img alt="image" src="https://github.com/user-attachments/assets/cba5626a-fe58-4912-a66c-c62e2b0f717a" />
+
 
 ## Sivuston ylläpitäjän oikeuksien rajoittaminen
 Sivuston ylläpitäjä ei tarvitse oikeuksia palvelimen yleiseen ylläpitoon tai web-palvelun konfiguraatioiden muuttamiseen. `root`-käyttäjällä on täydet oikeudet kaikkiin toimintoihin, jolloin sen käyttäminen voi olla riskialtista sivuston sisällön ylläpitämisessä. Tästä syystä ylläpitäjälle kannattaa tehdä erillinen tunnus. Seuraavassa esimerkissä hänelle on tehty webmin-tunnus `yllapitaja`.
