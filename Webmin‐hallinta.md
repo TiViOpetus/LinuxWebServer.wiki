@@ -28,7 +28,7 @@ _Määrittele tunnus, nimitiedot ja salasana (1). Valitse tämän jälkeen moduu
  
 <img alt="image" src="https://github.com/user-attachments/assets/a08f07e6-041c-4a5c-8b82-dc70122a4ab2" />
 
-_Valitse sopivat työkalut, kuten tiedostohallinta `File Manager` ja lataukset `Upload and Download`. Kuvassa on valittu myös muita työkaluja. jotka eivät ole välttämättömiä. Klikkaamalaa työkalun nimeä pääsee tekemään tarkempia asetuksia._
+_Valitse sopivat työkalut, kuten tiedostohallinta `File Manager` ja lataukset `Upload and Download`. Kuvassa on valittu myös muita työkaluja. jotka eivät ole välttämättömiä. Klikkaamalla työkalun nimeä pääsee tekemään tarkempia asetuksia._
 
 <img alt="image" src="https://github.com/user-attachments/assets/13995d46-0dcc-48f6-a4ab-000f0187eed4" />
 
