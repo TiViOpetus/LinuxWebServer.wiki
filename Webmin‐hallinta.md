@@ -42,3 +42,6 @@ Ylläpitäjälle voi rakentaa valmiiksi työkaluja palvelimen tilan seuraamiseen
 
 _Kuvassa ylläpitjä on kirjautunut omilla tunnuksillaan Webminiin. Hänellä on rajoitettu määrä tyäkaluja käytössään.  Valmiit tilan monitorointityökalut on poistettu ja niiden tilalle on tehty NGINX-palvelimen ja SSH-palvelimen toimintaa sekä vapaata levytilaa seuraavat monitorit._
 
+<img alt="image" src="https://github.com/user-attachments/assets/67e9b706-ff46-4733-b7a4-a8669993d6fc" />
+
+_Ylläpitäjän sivujenlautaus tapahtuu `File Manager`-työkalulla. Huomaa, että kansioita ladattaessa on muistettava valita `Directory Upload`-asetus._
