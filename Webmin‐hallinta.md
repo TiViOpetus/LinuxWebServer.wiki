@@ -33,3 +33,5 @@ _Valitse sopivat työkalut, kuten tiedostohallinta `File Manager` ja lataukset `
 <img alt="image" src="https://github.com/user-attachments/assets/13995d46-0dcc-48f6-a4ab-000f0187eed4" />
 
 _Oletusasetuksen `$Home` tilalle on lisätty polku `/var/www/html`, joka rajoittaa pääsyn vain sivuston ylläpidossa tarvittavaan hakemistoon._
+
+Lataustyökalussa oletuksena latauksia voi tehdä kaikkiin hakemistoihin`/`-asetuksella. Sen tilalle voisi myös asettaa polun `/var/www/html`.
