@@ -44,4 +44,4 @@ _Kuvassa ylläpitjä on kirjautunut omilla tunnuksillaan Webminiin. Hänellä on
 
 <img alt="image" src="https://github.com/user-attachments/assets/67e9b706-ff46-4733-b7a4-a8669993d6fc" />
 
-_Ylläpitäjän sivujenlautaus tapahtuu `File Manager`-työkalulla. Huomaa, että kansioita ladattaessa on muistettava valita `Directory Upload`-asetus._
+_Ylläpitäjän sivujenlautaus tapahtuu `File Manager`-työkalulla. Edellä kuvatuilla asetuksilla se näyttää suoraan oikean hakemiston web-palvelimella. Huomaa, että kansioita ladattaessa on muistettava valita `Directory Upload`-asetus._
