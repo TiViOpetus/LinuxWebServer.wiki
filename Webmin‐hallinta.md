@@ -35,3 +35,7 @@ _Valitse sopivat työkalut, kuten tiedostohallinta `File Manager` ja lataukset `
 _Oletusasetuksen `$Home` tilalle on lisätty polku `/var/www/html`, joka rajoittaa pääsyn vain sivuston ylläpidossa tarvittavaan hakemistoon._
 
 Lataustyökalussa oletuksena latauksia voi tehdä kaikkiin hakemistoihin`/`-asetuksella. Sen tilalle voisi myös asettaa polun `/var/www/html`.
+
+Ylläpitäjälle voi rakentaa valmiiksi työkaluja palvelimen tilan seuraamiseen. Seuraavassa kuvassa näkyy levytilan hallintaa tarkoitettu `Disk`-monitori, joka muuttaa tilaa, jos levytilaa on alle 10% jäljellä.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b969d483-842c-4690-bd80-51849505872d" />
