@@ -26,3 +26,6 @@ _Valitse Webmin-käyttäjien hallinta (1) ja luo uusi pääkäyttäjätason tunn
 
 _Määrittele tunnus, nimitiedot ja salasana (1). Valitse tämän jälkeen moduulit, joita ylläpitäjä voi käyttää (2)._
  
+<img alt="image" src="https://github.com/user-attachments/assets/a08f07e6-041c-4a5c-8b82-dc70122a4ab2" />
+
+_Valitse sopivat työkalut, kuten tiedostohallinta ja lataukset. Kuvassa on valittu myös muita työkaluja. jotka eivät ole välttämättömiä._
