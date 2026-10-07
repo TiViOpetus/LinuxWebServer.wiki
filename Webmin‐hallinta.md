@@ -41,7 +41,7 @@ _Oletusasetuksen `$Home` tilalle on lisätty polku `/var/www/html`, joka rajoitt
 
 Lataustyökalussa oletuksena latauksia voi tehdä kaikkiin hakemistoihin`/`-asetuksella. Sen tilalle voisi myös asettaa polun `/var/www/html`.
 
-Ylläpitäjälle voi rakentaa valmiiksi työkaluja palvelimen tilan seuraamiseen. Seuraavassa kuvassa näkyy levytilan hallintaa tarkoitettu `Disk Space`-monitori, joka muuttaa tilaa, jos levytilaa on alle 10% jäljellä Sekä Web-palvelun tärkeimpien palvelinten tilat.
+Ylläpitäjälle voi rakentaa valmiiksi työkaluja palvelimen tilan seuraamiseen. Seuraavassa kuvassa näkyy levytilan hallintaa tarkoitettu `Disk Space`-monitori, joka muuttaa tilaa, jos levytilaa on alle 10% jäljellä. Lisäksi kannattaa luoda monitorit Web-palvelun tärkeimpien palvelinten tiloista.
 
 <img alt="image" src="https://github.com/user-attachments/assets/40a54351-5538-4f23-ba3b-31b548c5ed74" />
 
