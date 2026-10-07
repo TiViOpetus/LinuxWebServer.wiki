@@ -14,3 +14,15 @@ sh webmin-setup-repo.sh
 ```shell
 apt-get install --install-recommends webmin usermin
 ```
+
+## Sivuston ylläpitäjän oikeuksien rajoittaminen
+Sivuston ylläpitäjä ei tarvitse oikeuksia palvelimen yleiseen ylläpitoon tai web-palvelun konfiguraatioiden muuttamiseen. `root`-käyttäjällä on täydet oikeudet kaikkiin toimintoihin, jolloin sen käyttäminen voi olla riskialtista sivuston sisällön ylläpitämisessä. Tästä syystä ylläpitäjälle kannattaa tehdä erillinen tunnus. Seuraavassa esimerkissä hänelle on tehty webmin-tunnus `yllapitaja`.
+
+<img alt="image" src="https://github.com/user-attachments/assets/f31fa413-bcd6-4bbd-9c8b-2c681ba7da24" />
+
+_Valitse Webmin-käyttäjien hallinta (1) ja luo uusi pääkäyttäjätason tunnus (2)_
+
+<img alt="image" src="https://github.com/user-attachments/assets/854fbba3-58b1-461b-ac19-4903fc9bd6e4" />
+
+_Määrittele tunnus, nimitiedot ja salasana (1). Valitse tämän jälkeen moduulit, joita ylläpitäjä voi käyttää (2)._
+ 
