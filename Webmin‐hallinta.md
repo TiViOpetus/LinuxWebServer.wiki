@@ -40,5 +40,5 @@ Ylläpitäjälle voi rakentaa valmiiksi työkaluja palvelimen tilan seuraamiseen
 
 <img alt="image" src="https://github.com/user-attachments/assets/40a54351-5538-4f23-ba3b-31b548c5ed74" />
 
-_Kuvassa ylläpitjä on kirjautunut omilla tunnuksissaan Webminiin. Hänellä on rajoitettu määrä tyäkaluja käytössään.  Valmiit tilan monitorointityökalut on poistettu ja niiden tilalle on tehty NGINX-palvelimen ja SSH-palvelimen toimintaa sekä vapaata levytilaa seuraavat monitorit._
+_Kuvassa ylläpitjä on kirjautunut omilla tunnuksillaan Webminiin. Hänellä on rajoitettu määrä tyäkaluja käytössään.  Valmiit tilan monitorointityökalut on poistettu ja niiden tilalle on tehty NGINX-palvelimen ja SSH-palvelimen toimintaa sekä vapaata levytilaa seuraavat monitorit._
 
