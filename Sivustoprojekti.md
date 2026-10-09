@@ -1,0 +1,8 @@
+# Tivi-sivuston suunnittelu ja toteutus
+Harjoituksessa suunnitellaan ja toteutetaan **TiVi**:n esittelysivusto. Tarkoituksena on kertoa tukihenkilöiden ja ohjelmistokehittäjien koulutuksesta sekä osaston erilaisista tiloista. Tilojen esittely tapahtuu **Marzipano** tai **Pandellum**-sovelluksen avulla tehdyllä virtuaalikierroksella. Tehtävän vaiheet:
+
+1. Luodaan projektille Github-repositorio
+2. Tehdään Github-projekti sivuston toteuttamista ja testaamista varten
+3. Tehdään graafinen ohjeistus sivustolle: Fontit, värit, logot
+4. Sovitaan sivuston rakenne: sivujen määrä, sivujen nimet ja kuka tekee minkäkin sivun
+5. Totetutetaan yhtenäinen navigointi, kun sivut on tehty ja testattu.
