@@ -15,3 +15,5 @@ Graafiseen suunnitteluun voi käyttää esim. Canvaa tai Affinity Studiota (reki
 
 * Marzipano Tool: [Sivu kuvien muuntamiseen](https://www.marzipano.net/tool/)
 * Affinity [Lataussivu](https://www.affinity.studio/download)
+
+> 💡 Vaihtoehtona Marzipano Tool -sovellukselle voi kokeilla **Pannellum**-sovellusta, jonka [sivusto](https://pannellum.org/) auttaa alkuun. Rasekon githubista löytyy opiskelijoiden tekemä [Python-työkalu](https://github.com/Raision-seudun-koulutuskuntayhtyma/360-kuvaus), jolla voi muuntaan Marzipano-tiedostoja Pannellum-muotoon
