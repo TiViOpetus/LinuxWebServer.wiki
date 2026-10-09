@@ -6,3 +6,5 @@ Harjoituksessa suunnitellaan ja toteutetaan **TiVi**:n esittelysivusto. Tarkoitu
 3. Tehdään graafinen ohjeistus sivustolle: Fontit, värit, logot
 4. Sovitaan sivuston rakenne: sivujen määrä, sivujen nimet ja kuka tekee minkäkin sivun
 5. Totetutetaan yhtenäinen navigointi, kun sivut on tehty ja testattu.
+
+Graafiseen suunnitteluun voi käyttää esim. Canvaa tai Affinity Studiota (rekisteröityminen `@edu.raseko.fi`-tunnuksella). Tehkää logosta myös SVG-versio, jota voi käyttää kuvakkeena (ikonina) web-sivulla.
