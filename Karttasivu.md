@@ -1,5 +1,11 @@
 # Leaflet-karttakirjasto
 
+Sähköisissä asiointipalveluissa käytetään usein erilaisia karttoja. Vaihtoehtoja on runsaasti. Jos ei haluta käyttää API-avainta vaativia kirjastoja, kuten Google Maps tai Apple Maps -kirjastoja, voi valita avoimeen lähdekoodiin perustuvan Leaflet-kirjaston ja Open Street Map (OSM) -kartat. Suraavassa esimerkissä luodaan kartta, joka näyttää Rasekon kampukselta Eeronkuja 3: rakennuksista kiinnostuken kohteena olevan A-rakennuksen.
+
+## Karttojen lataaminen ja karttasivun tyylit
+
+Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää rakennuksen tiedot. Karttasivun tyylit on määritelty tiedostossa `mapstyles.css` ja karttakirjastoon liittyvässä tyylitiedostossa `leaflet.css`. Itse karttakirjasto ladataan käyttäjän selaimelle CDN-palvelusta (Content  Delivery Network) osoitteesta `https://unpkg.com`. Kartan keskipiste ja EK3A-rakennuksen sijainti on annettu **GPS**-koordinaatteina 60.4786 astetta pohjoista leveyttä ja  22.1636 astetta itäistä pituutta.
+
 ```html
 <!DOCTYPE html>
 <html lang="fi">
