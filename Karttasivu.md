@@ -55,9 +55,8 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
                     let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
 
                     // Popup for the marker
-                    // If data is sent directly to popup, it will handel it as name of variable
+                    // If data is sent directly to popup it will handle it as the name of a variable
                     // Building ID is read from invisible elements in the begining of the page using getElementById method
-                    // It can also be translated into strin using `{{buildingId}}`-form
                     let info = document.getElementById('bid')
                     marker.bindPopup(info).openPopup();
                 </script>
