@@ -14,15 +14,15 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Kartta</title>
 
-        {{!-- Common style definitions for pages, stored locally --}}
+        <!-- Common style definitions for pages, stored locally -->
         <link rel="stylesheet" href="mapstyles.css">
 
-        {{!-- Leaflet map style definitions from CDN --}}
+        <!-- Leaflet map style definitions from CDN -->
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
         crossorigin=""/>
 
-        {{!-- Javascript libarary from CDN to handle maps --}}
+        <!-- Javascript libarary from CDN to handle maps -->
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
         crossorigin=""></script>
@@ -30,7 +30,7 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
 
     <body>
         
-        {{!-- Invisible part of the page to store data elements for popups --}}
+        <!-- Invisible part of the page to store data elements for popups -->
         <div class="not-visible">
             <div id="bid">EK3A</div>
         </div> 
@@ -55,15 +55,16 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
                     let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
 
                     // Popup for the marker
-                    // If data is sent directly to popup it will handle it as the name of a variable
+                    // If data is sent directly to popup, it will handel it as name of variable
                     // Building ID is read from invisible elements in the begining of the page using getElementById method
+                    // It can also be translated into strin using `{{buildingId}}`-form
                     let info = document.getElementById('bid')
                     marker.bindPopup(info).openPopup();
                 </script>
             </div>
         </div>  
     </body>
-   
+</html>
 ```
 
 Kartan tyylittelyt perustuvat valmiiseen CSS-tiedostoon. Kartan yhteydessä esiintyvät tekstit on haluttu käyttämään samoja värjejä kuin kartassa. Tiedosto näyttää seuraavalta:
