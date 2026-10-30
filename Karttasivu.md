@@ -57,7 +57,6 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
                     // Popup for the marker
                     // If data is sent directly to popup, it will handel it as name of variable
                     // Building ID is read from invisible elements in the begining of the page using getElementById method
-                    // It can also be translated into strin using `{{buildingId}}`-form
                     let info = document.getElementById('bid')
                     marker.bindPopup(info).openPopup();
                 </script>
@@ -66,6 +65,7 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
     </body>
 </html>
 ```
+Sivun otsaketiedoissa (head) on linkit JavaScript-koodiin ja runko-osassa (body) skripti, joka lataa kartan ja tallentaa sen muuttujaan `rasekomap`. Karttaan lisätään paikkamerkki käyttämällä muuttujaa `marker`. Lisäksi karttaan lisätään tekijänoikeustiedot. Kun merkkiä klikataan, se näyttää rakennuksen tiedot, jotka löytyvät sivulta div-elementistä, jonka id on `bid`. Elementti on piilotettu sijoittamalla se toisen div-elementin sisälle, jolle on määritelty luokka `not-visible`. Tämän luokans CSS-tyyli piilottaa sen sisällön sivulta.
 
 Kartan tyylittelyt perustuvat valmiiseen CSS-tiedostoon. Kartan yhteydessä esiintyvät tekstit on haluttu käyttämään samoja värjejä kuin kartassa. Tiedosto näyttää seuraavalta:
 
@@ -204,4 +204,4 @@ Kartan tyylittelyt perustuvat valmiiseen CSS-tiedostoon. Kartan yhteydessä esii
   }
 }
 ```
-Jos kartta sijoitetaan `iframe`-elementin sisälle kartan kokoon liittyvät asetukset voi poistaa.
+Jos kartta sijoitetaan `iframe`-elementin sisälle kartan kokoon liittyvät asetukset voi poistaa. CSS-tiedostossa on myös muita asetuksia, jotka liittyvät karttojen käyttämiseen itsenäisinä sivuina. Kaikki käyttämättömät CSS-määritykset voi tarvittaessa poistaa.
