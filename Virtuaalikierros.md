@@ -10,3 +10,17 @@ Sivustoon lisätään **Marzipano Tool**-työkalulla tehdyt virtuaalikierrokset 
 `img` | | Panikkeiden ja muiden käyttöliittymäelementtien kuvakkeet
 `vendor` | | Marzipanon renderöintiin liittyvä koodi
 
+## Muutokset html-tiedostoon
+Kun tiedostojen nimiä muutetaan, ne on kirjattava html-tiedostoon, jotta se löytää javaScript-tiedostot uusilla nimilla. Tiedostojen polut löytyvät html-tiedoston lopusta. Muutettuna se näyttää seuraavalta:
+
+```html
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="ek3data.js"></script>
+<script src="ek3.js"></script>
+
+</body>
+</html>
+```` 
