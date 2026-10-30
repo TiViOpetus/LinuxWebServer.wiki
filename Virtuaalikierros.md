@@ -6,6 +6,7 @@ Sivustoon lisätään **Marzipano Tool**-työkalulla tehdyt virtuaalikierrokset 
 `index.html` | `ek3.html` | Virtuaalikierroksen sivu, joka lataa tarvittavan datan ja javaScript-koodin
 `index.js` | `ek3.js` | Koodi, joka mahdollistaa tiloissa liikkumisen ja muun toiminnallisuuden
 `data.js` | `ek3data.js` | Kuvien ja linkkien sijaintiin ja asentoihin liittyvät tiedot
+`style.css` | | Virtuaalikierroksen tyylimääritykset
 `tiles` | | Mosaiikit, joista 360-kuva muodostetaan selaimessa
 `img` | | Panikkeiden ja muiden käyttöliittymäelementtien kuvakkeet
 `vendor` | | Marzipanon renderöintiin liittyvä koodi
@@ -27,3 +28,5 @@ Kun tiedostojen nimiä muutetaan, ne on kirjattava html-tiedostoon, jotta se lö
 Kun tiedostot on siirretty www-palvelimelle `/var/www/html`-hakemiston sisältö näyttää seuraavalta:
 
 <img alt="image" src="https://github.com/user-attachments/assets/52df5e94-2914-43c4-aaa4-b4b1206134fc" />
+
+_Palvelimen `assets`-kansiosta löytyvät Bootstrap Studion luomat javaScript- ja CSS-tiedostot sekä sivuilla käytetyt kuvat. Kansiot `img`, `tiles` ja `vendor` sisältävät Marzipanolla luotujen sivujen kuvat ja kuvakkeet sekä javascript-kirjastoja. `style.css` on Marzipanon luoma tyylitiedosto. Karttojen  tyylit on määritelty `mapstyles.css`-tiedostossa. Loput tiedostot ovat eri sivujen html-tiedostoja._
