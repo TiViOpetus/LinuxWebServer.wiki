@@ -24,3 +24,6 @@ Kun tiedostojen nimiä muutetaan, ne on kirjattava html-tiedostoon, jotta se lö
 </body>
 </html>
 ```` 
+Kun tiedostot on siirretty www-palvelimelle `/var/www/html`-hakemiston sisältö näyttää seuraavalta:
+
+<img alt="image" src="https://github.com/user-attachments/assets/52df5e94-2914-43c4-aaa4-b4b1206134fc" />
