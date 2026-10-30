@@ -25,6 +25,7 @@ Seuraavissa esimerkeissä on Bootstrapt Studion valmiita malleja muokkaamalla to
 
 <img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/5d7977e9-1139-439d-9c19-8642555c0e05" />
 
+Virtuaalikierroksen ja kartat voisi myös upottaa sivuille käyttämällä `<iframe>`-elementtiä
 ## Linkkejä sovelluksiin
 
 360-kuvista voi tehdä web-pohaisia virtuaalikierroksia:
