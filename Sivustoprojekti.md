@@ -19,8 +19,11 @@ Seuraavissa esimerkeissä on Bootstrapt Studion valmiita malleja muokkaamalla to
 
 <img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/868f1e15-4af3-4790-9db8-c4542f84666c" />
 
-<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/066e74eb-3f47-4fec-b751-da1959da04ac" />
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/5e8e6103-70a8-4526-b03e-ad0a507eade7" />
 
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/0a4d9fbc-7c4d-4c1a-b705-93026b1112d8" />
+
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/5d7977e9-1139-439d-9c19-8642555c0e05" />
 
 ## Linkkejä sovelluksiin
 
