@@ -19,4 +19,4 @@ Työskentely kannattaa tehdä seuraavasti:
 12. Kun sivu toimii, projektin vetäjä voi päivittää sivun haaran `development`-haaraan. 
 13. Kun kaikki sivut ovat valmiina päivitetään `main`-haara `development`-haaran mukaisesti. Jätetään Bootstrap Studion projektitiedosto pois.
 
-
+> ⚠️ Yksisivuiset mallit tekevät sivustosta yhden pitkän www-sivun, joka on yleensä jaettu osiin (section), jotta navigointi sivun sisällä onnistuisi. Tästä rakenteesta johtuen niiden muokkaaminen saattaa olla todella työlästä. Helpommalla pääsee, kun valitsee malliksi jonkin monisivuisen vaihtoehdon.
