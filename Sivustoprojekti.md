@@ -9,6 +9,14 @@ Harjoituksessa suunnitellaan ja toteutetaan **TiVi**:n esittelysivusto. Tarkoitu
 
 Graafiseen suunnitteluun voi käyttää esim. Canvaa tai Affinity Studiota (rekisteröityminen `@edu.raseko.fi`-tunnuksella). Tehkää logosta myös SVG-versio, jota voi käyttää kuvakkeena (ikonina) web-sivulla.
 
+## Esimerkkisivuston sivut
+
+Seuraavissa esimerkeissä on Bootstrapt Studion valmiita malleja muokkaamalla toteutettu sivusto:
+
+<img width="1015" height="955" alt="image" src="https://github.com/user-attachments/assets/f8e352ed-6378-4679-92e4-742808d06902" />
+
+
+
 ## Linkkejä sovelluksiin
 
 360-kuvista voi tehdä web-pohaisia virtuaalikierroksia:
