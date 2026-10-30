@@ -8,7 +8,7 @@ Työskentely kannattaa tehdä seuraavasti:
 1. Luodaan `development`-haara tyhjästä `main`-haarasta. 
 2. Kloonataan repositorio ryhmän kaikkiin tietokoneisiin.
 3. Sovitaan käytettävät fontit ja värisävyt
-4. Ryhmän vetäjä luo Bootstrap Studio -projektin jotain sopivaa mallia käyttäen ja tekee fontti ja värimääritykset. Jos kuvat ovat valmiina ladataan myös ne projektiin. Samalla voi luoda kotisivun `index.html`
+4. Ryhmän vetäjä luo Bootstrap Studio -projektin jotain sopivaa mallia käyttäen ja tekee fontti- ja värimääritykset. Jos kuvat ovat valmiina ladataan myös ne projektiin. Samalla voi luoda kotisivun `index.html`
 5. Tallennetaan projekti `development`-haaraan.
 6. Viedään sivut ja siihen liittyvät kansio `Export`-toiminnolla paikalliseen repositorioon
 7. Vahvistetaan (commit) muutokset Github Desktopin avulla ja päivitetään `development`-haara Githubissa (push origin).
