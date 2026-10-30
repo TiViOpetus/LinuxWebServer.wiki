@@ -13,8 +13,13 @@ Graafiseen suunnitteluun voi käyttää esim. Canvaa tai Affinity Studiota (reki
 
 Seuraavissa esimerkeissä on Bootstrapt Studion valmiita malleja muokkaamalla toteutettu sivusto:
 
-<img width="1015" height="955" alt="image" src="https://github.com/user-attachments/assets/f8e352ed-6378-4679-92e4-742808d06902" />
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/79b507fd-a9e3-4d27-894b-66dbe52763c3" />
 
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/da0e9952-9b11-4b0d-9677-16bd9abd25b1" />
+
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/868f1e15-4af3-4790-9db8-c4542f84666c" />
+
+<img width="1015" height="1078" alt="image" src="https://github.com/user-attachments/assets/066e74eb-3f47-4fec-b751-da1959da04ac" />
 
 
 ## Linkkejä sovelluksiin
