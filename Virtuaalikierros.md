@@ -1,5 +1,5 @@
 # Virtuaalikierros
-Sivustoon lisätään **Marzipano Tool**-työkalulla tehdyt virtuaalikierrokset EK3A ja EK4A rakennuksissa sijaitsevista TiVi:n tiloista. Sovellus tuottaa joukon tiedostoja ja kansioita ja pakkaa ne ZIP-tiedostoon. Kansiosta `app-files` löytyy seuraavat tiedostot, jotka nimetään uudelleen ennen niiden siirtämistä tuotantopalvelimelle. Tiedostojen nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta:
+Sivustoon lisätään **Marzipano Tool**-työkalulla tehdyt virtuaalikierrokset EK3A ja EK4A rakennuksissa sijaitsevista TiVi:n tiloista. Sovellus tuottaa joukon tiedostoja ja kansioita ja pakkaa ne ZIP-tiedostoon. Kansiosta `app-files` löytyy seuraavat tiedostot, jotka nimetään uudelleen ennen niiden siirtämistä tuotantopalvelimelle. Uudelleen nimeäminen on välttämätöntä, koska sivustossa voi olla vain yksi `index.html`-sivu. Myös muut tiedostot kannattaa nimetä uudelleen, jos sivustoon tulee useampia virtuaalikierroksia. Tiedostojen nimet ja käyttötarkoitukset ilmenevät seuraavasta taulukosta:
 
 | Nimi | Muutettu nimi | Tarkoitus |
 |---|---|---|
