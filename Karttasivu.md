@@ -215,9 +215,10 @@ Jos kartta sijoitetaan `iframe`-elementin sisälle kartan kokoon liittyvät aset
 
 ## Kartan sijoittaminen sivun sisälle
 Jos kartta halutaan upottaa sivulle, voi hakea iframe-elementin Bootstrap Studioon ja sijoitta kartan sen sisälle. Kartan otsikon voi tällöin poistaa.
+
 <img alt="image" src="https://github.com/user-attachments/assets/28da74a2-64ac-4d15-8a55-a5691299c9a3" />
 
-
+Seuraava koodi sijoittaa kartan sivulle. Se on sijoitettu konttiin, jossa on otsikot ja painike kartan avaamiseksi erilliselle sivulle.
 ```html
 <iframe src="kartta.html" width="100%" height="800" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
 ```
