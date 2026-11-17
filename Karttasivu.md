@@ -33,12 +33,13 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
         <!-- Invisible part of the page to store data elements for popups -->
         <div class="not-visible">
             <div id="bid">EK3A</div>
+	        <div id="bid2">EK4A</div>
         </div> 
         <div class="container">
             <div id="map">
                 <h1 class="modern-header">Leaflet-kartta Rasekon kampukselta</h1>
 
-                {{!-- It is very important to define height for the map and give a id for it --}}
+                <!-- It is very important to define height for the map and give a id for it -->
                 <div class="map-frame" id="mapid"></div>
 
                 <script>
@@ -53,18 +54,24 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
 
                     // Add a marker at the specified coordinates
                     let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
+		            let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
 
-                    // Popup for the marker
-                    // If data is sent directly to popup, it will handel it as name of variable
-                    // Building ID is read from invisible elements in the begining of the page using getElementById method
-                    let info = document.getElementById('bid')
+                    // Popups for map markers
+                    // If data is sent directly to popup, it will handle it as name of variable so
+                    // building ID is read from invisible elements in the begining of the page using getElementById method
+                    let info = document.getElementById('bid');
+                    let info2 = document.getElementById('bid2');
                     marker.bindPopup(info).openPopup();
+		            marker2.bindPopup(info2).openPopup();
                 </script>
             </div>
         </div>  
     </body>
-</html>
+    
+
 ```
+
+
 Sivun otsaketiedoissa (head) on linkit JavaScript-koodiin ja runko-osassa (body) skripti, joka lataa kartan ja tallentaa sen muuttujaan `rasekomap`. Karttaan lisätään paikkamerkki käyttämällä muuttujaa `marker`. Lisäksi karttaan lisätään tekijänoikeustiedot. Kun merkkiä klikataan, se näyttää rakennuksen tiedot, jotka löytyvät sivulta div-elementistä, jonka id on `bid`. Elementti on piilotettu sijoittamalla se toisen div-elementin sisälle, jolle on määritelty luokka `not-visible`. Tämän luokans CSS-tyyli piilottaa sen sisällön sivulta.
 
 Kartan tyylittelyt perustuvat valmiiseen CSS-tiedostoon. Kartan yhteydessä esiintyvät tekstit on haluttu käyttämään samoja värjejä kuin kartassa. Tiedosto näyttää seuraavalta:
