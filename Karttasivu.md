@@ -212,3 +212,12 @@ Kartan tyylittelyt perustuvat valmiiseen CSS-tiedostoon. Kartan yhteydessä esii
 }
 ```
 Jos kartta sijoitetaan `iframe`-elementin sisälle kartan kokoon liittyvät asetukset voi poistaa. CSS-tiedostossa on myös muita asetuksia, jotka liittyvät karttojen käyttämiseen itsenäisinä sivuina. Kaikki käyttämättömät CSS-määritykset voi tarvittaessa poistaa.
+
+## Kartan sijoittaminen sivun sisälle
+Jos kartta halutaan upottaa sivulle, voi hakea iframe-elementin Bootstrap Studioon ja sijoitta kartan sen sisälle. Kartan otsikon voi tällöin poistaa.
+<img alt="image" src="https://github.com/user-attachments/assets/28da74a2-64ac-4d15-8a55-a5691299c9a3" />
+
+
+```html
+<iframe src="kartta.html" width="100%" height="800" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+```
