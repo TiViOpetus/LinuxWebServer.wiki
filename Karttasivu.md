@@ -273,7 +273,7 @@ Silloin, kun kartta upotetaan sivulle `iframe`-elementin avulla, voi tehdä kart
         <!-- Invisible part of the page to store data elements for popups -->
         <div style="visibility: hidden;">
             <div id="bid">Eeronkuja 3A</div>
-	        <div id="bid2">Eeronkuja 4A</div>
+	    <div id="bid2">Eeronkuja 4A</div>
         </div> 
         <div class="map-container">
             <div id="map">
@@ -301,7 +301,7 @@ Silloin, kun kartta upotetaan sivulle `iframe`-elementin avulla, voi tehdä kart
                     let info = document.getElementById('bid');
                     let info2 = document.getElementById('bid2');
                     marker.bindPopup(info).openPopup();
-		            marker2.bindPopup(info2).openPopup();
+		    marker2.bindPopup(info2).openPopup();
                 </script>
             </div>
         </div>  
