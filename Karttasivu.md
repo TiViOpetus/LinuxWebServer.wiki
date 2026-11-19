@@ -222,3 +222,90 @@ Seuraava koodi sijoittaa kartan sivulle. Se on lisätty konttiin, jossa on otsik
 ```html
 <iframe src="kartta.html" width="100%" height="800" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
 ```
+
+Silloin, kun kartta upotetaan sivulle `iframe`-elementin avulla, voi tehdä kartan myös ilman erillistä css-tiedostoa. Seuraavassa esimerkisssä sama kartta, jossa muotoilut on sijoitettu suoraan html-tiedostoon:
+
+```html
+<!DOCTYPE html>
+<html lang="fi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kartta</title>
+
+        <!-- Leaflet map style definitions from a CDN -->
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+
+        <!-- Javascript libarary from the CDN to handle maps -->
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""></script>
+
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            .map-container {
+                width: 80%;
+                height: fit-content;
+                margin: auto;
+                overflow: auto;
+                padding: 20px;
+                background: whitesmoke;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                /* Adjust width for smaller screens */
+                @media (max-width: 800px) {
+                    width: 100%;
+                }
+            }
+
+            .map-frame {
+                height: 80vh;
+                z-index: 0;
+            }
+        </style>
+    </head>
+
+    <body>
+        
+        <!-- Invisible part of the page to store data elements for popups -->
+        <div style="visibility: hidden;">
+            <div id="bid">Eeronkuja 3A</div>
+	        <div id="bid2">Eeronkuja 4A</div>
+        </div> 
+        <div class="map-container">
+            <div id="map">
+                
+                <!-- It is very important to define height for the map and give a id for it -->
+                <div class="map-frame" id="mapid"></div>
+
+                <script>
+                    // Initialize the map and set its view to the specified coordinates and zoom level
+                    let rasekomap = L.map('mapid').setView([60.4786, 22.1636], 15);
+
+                    // Add a tile layer to the map (OpenStreetMap tiles)
+                    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                        attribution: 'Map data © <a href="https://openstreetmap.org">OpenStreetMap</a> contributors',
+                        maxZoom: 19,
+                    }).addTo(rasekomap);
+
+                    // Add a marker at the specified coordinates
+                    let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
+		            let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
+
+                    // Popups for map markers
+                    // If data is sent directly to popup, it will handle it as name of variable so
+                    // building ID is read from invisible elements in the begining of the page using getElementById method
+                    let info = document.getElementById('bid');
+                    let info2 = document.getElementById('bid2');
+                    marker.bindPopup(info).openPopup();
+		            marker2.bindPopup(info2).openPopup();
+                </script>
+            </div>
+        </div>  
+    </body>
+    
+
+```
