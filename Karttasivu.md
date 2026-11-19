@@ -293,7 +293,7 @@ Silloin, kun kartta upotetaan sivulle `iframe`-elementin avulla, voi tehdä kart
 
                     // Add a marker at the specified coordinates
                     let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
-		            let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
+		    let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
 
                     // Popups for map markers
                     // If data is sent directly to popup, it will handle it as name of variable so
