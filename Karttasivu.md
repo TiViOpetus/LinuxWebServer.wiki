@@ -17,12 +17,12 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
         <!-- Common style definitions for pages, stored locally -->
         <link rel="stylesheet" href="mapstyles.css">
 
-        <!-- Leaflet map style definitions from CDN -->
+        <!-- Leaflet map style definitions from a CDN -->
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
         crossorigin=""/>
 
-        <!-- Javascript libarary from CDN to handle maps -->
+        <!-- Javascript libarary from the CDN to handle maps -->
         <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
         crossorigin=""></script>
@@ -39,11 +39,11 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
             <div id="map">
                 <h1 class="modern-header">Leaflet-kartta Rasekon kampukselta</h1>
 
-                <!-- It is very important to define height for the map and give a id for it -->
+                <!-- It is very important to define the height for the map and give an id for it -->
                 <div class="map-frame" id="mapid"></div>
 
                 <script>
-                    // Initialize the map and set its view to the specified coordinates and zoom level
+                    // Initialize the map and set its view to specified coordinates and zoom level
                     let rasekomap = L.map('mapid').setView([60.4786, 22.1636], 16);
 
                     // Add a tile layer to the map (OpenStreetMap tiles)
@@ -52,9 +52,9 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
                         maxZoom: 19,
                     }).addTo(rasekomap);
 
-                    // Add a marker at the specified coordinates
+                    // Add markers at the specified coordinates
                     let marker = L.marker([60.4786, 22.1636]).addTo(rasekomap);
-		            let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
+		    let marker2 = L.marker([60.4787, 22.1619]).addTo(rasekomap);
 
                     // Popups for map markers
                     // If data is sent directly to popup, it will handle it as name of variable so
@@ -62,7 +62,7 @@ Seuraavassa koodissa tehdään staattinen sivu, joka lataa kartan ja näyttää 
                     let info = document.getElementById('bid');
                     let info2 = document.getElementById('bid2');
                     marker.bindPopup(info).openPopup();
-		            marker2.bindPopup(info2).openPopup();
+		    marker2.bindPopup(info2).openPopup();
                 </script>
             </div>
         </div>  
