@@ -27,7 +27,8 @@ Seuraavissa esimerkeissä on Bootstrapt Studion valmiita malleja muokkaamalla to
 
 Virtuaalikierroksen ja kartat voisi myös upottaa sivuille käyttämällä `<iframe>`-elementtiä
 
-<img alt="image" src="https://github.com/user-attachments/assets/fe96e0e9-02b5-4b3a-be5d-a8c2f23546d8" />
+<img alt="image" src="https://github.com/user-attachments/assets/34d2a28b-2ba0-4bc8-8b24-a19198b9582e" />
+
 
 ## Linkkejä sovelluksiin
 
